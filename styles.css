@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    /* https://grabient.com/HQVgDAjANKDMAcMQHYCcNkDYw0wJmlABZkZZNYYJVTgDS9gxUiojgJ50cBaMOvJhhEweKBDqwxweBSA?angle=180 */
+
+    background: linear-gradient(180deg, #918c7f 0.000%, #676d92 50.000%, #063e80 100.000%);
+}
+
+#wrapper {
+    padding: 100px;
+    border-radius: 30px;
+    background-color: white;
+}
+
+#chrono {
+    text-align: center;
+    font-size: 100px;
+    margin-bottom: 30px;
+}
+
+button {
+    font-size: 25px;
+    width: 150px;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+button:not(:last-child){
+    margin-right: 15px;
+
+}
+
+button:nth-child(2){
+    background-color: #dfdfdf;
+}
+
+button:last-child{
+    background-color: #3a6eff;
+    color: white;
+}
